@@ -1,0 +1,32 @@
+{
+  "result": [
+    {
+      "nim": "2201511026",
+      "name": "Talitha Luthfi Endriyanti",
+      "birth_date": "2004-08-03",
+      "major": "S1 Informatika",
+      "poster": "https://drive.google.com/uc?export=view&id=11MNSBLTYKFapHghpZc8CBwgHKQbEJws4"
+    },
+    {
+      "nim": "2210511044",
+      "name": "Rahma Ilyas Al Kahfi",
+      "birth_date": "2003-07-05",
+      "major": "S1 Informatika",
+      "poster": "https://drive.google.com/uc?export=view&id=1wYZ6e7ovm5IL4bqol8oj7DpsHP2uvZH7"
+    },
+    {
+      "nim": "2210511068",
+      "name": "Muhammad Nur Alam",
+      "birth_date": "2003-09-23",
+      "major": "S1 Informatika",
+      "poster": "https://drive.google.com/uc?export=view&id=1Plnzp0iD5pkj5ymmcLIV52VJ3Mo1V23p"
+    },
+    {
+      "nim": "2210511080",
+      "name": "Muhammad Reza Adi Pratama",
+      "birth_date": "2005-01-31",
+      "major": "S1 Informatika",
+      "poster": "https://drive.google.com/uc?export=view&id=1aAKxyqQNw0zlh4gDbCV1ILC919t70zEe"
+    }
+  ]
+}
