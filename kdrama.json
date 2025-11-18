@@ -1,0 +1,104 @@
+{
+  "result": [
+    {
+      "title": "Hospital Playlist",
+      "year": 2020,
+      "director": "Shin Won-ho",
+      "genre": "Medical, Slice of Life",
+      "episodes": 24,
+      "network": "tvN / Netflix",
+      "rating": 9.1,
+      "poster": "https://drive.google.com/uc?export=view&id=1z2jpcVmJuQcD_9acqkI3kpMgOxYKrDVC"
+    },
+    {
+      "title": "Reply 1988",
+      "year": 2015,
+      "director": "Shin Won-ho",
+      "genre": "Family, Comedy, Slice of Life",
+      "episodes": 20,
+      "network": "tvN",
+      "rating": 9.2,
+      "poster": "https://drive.google.com/uc?export=view&id=1Jst8h4_qVsHWlRdqixp5K7ObRq5L0RWZ"
+    },
+    {
+      "title": "Business Proposal",
+      "year": 2022,
+      "director": "Park Sun-ho",
+      "genre": "Romantic Comedy",
+      "episodes": 12,
+      "network": "SBS / Netflix",
+      "rating": 8.5,
+      "poster": "https://drive.google.com/uc?export=view&id=12xPE5p2tnynKnd-WOEj9_d66_UlOsf7J"
+    },
+    {
+      "title": "Partners for Justice",
+      "year": 2018,
+      "director": "Noh Do-chul",
+      "genre": "Crime, Forensic, Mystery",
+      "episodes": 32,
+      "network": "MBC",
+      "rating": 9.3,
+      "poster": "https://drive.google.com/uc?export=view&id=1D-J-uG0sviCziOjD7PA24UlJGQOfGkuF"
+    },
+    {
+      "title": "Our Beloved Summer",
+      "year": 2021,
+      "director": "Kim Yoon-jin",
+      "genre": "Romance, Comedy",
+      "episodes": 16,
+      "network": "SBS / Netflix",
+      "rating": 8.8,
+      "poster": "https://drive.google.com/uc?export=view&id=1Lt9rQmYopZvefTkMJ9IJ1tTZeJ4RxVXx"
+    },
+    {
+      "title": "Dr. Romantic",
+      "year": 2016,
+      "director": "Yoo In-shik",
+      "genre": "Medical, Drama",
+      "episodes": 45,
+      "network": "SBS",
+      "rating": 8.9,
+      "poster": "https://drive.google.com/uc?export=view&id=1ie7TaVjj8xbm-8UxfAz3wEWZPp61XwFT"
+    },
+    {
+      "title": "Taxi Driver",
+      "year": 2021,
+      "director": "Park Joon-woo",
+      "genre": "Action, Crime, Thriller",
+      "episodes": 32,
+      "network": "SBS",
+      "rating": 8.9,
+      "poster": "https://drive.google.com/uc?export=view&id=1nfeO8Y02BaGDeLifNud3XfhjiESl1I0V"
+    },
+    {
+      "title": "Fight for My Way",
+      "year": 2017,
+      "director": "Lee Na-jeong",
+      "genre": "Romance, Slice of Life",
+      "episodes": 16,
+      "network": "KBS2",
+      "rating": 8.7,
+      "poster": "https://drive.google.com/uc?export=view&id=1MEkr9dw0sgchBsnIwthjXl6zYaTCKqbH"
+    },
+    {
+      "title": "Goblin",
+      "year": 2016,
+      "director": "Lee Eung-bok",
+      "genre": "Fantasy, Romance",
+      "episodes": 16,
+      "network": "tvN",
+      "rating": 8.7,
+      "poster": "https://drive.google.com/uc?export=view&id=1aF1FLeCcvoezDBcAr4b3pbxTFhKpPBTx"
+    },
+    {
+      "title": "Lovely Runner",
+      "year": 2024,
+      "director": "Yoon Jong-ho",
+      "genre": "Romance, Time Travel, Youth",
+      "episodes": 16,
+      "network": "tvN",
+      "rating": 8.9,
+      "poster": "https://drive.google.com/uc?export=view&id=12YPb-xN_nhR8xavT3brsZbjx9Z3Tr7vs"
+    }
+  ]
+}
